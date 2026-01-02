@@ -1,0 +1,32 @@
+{
+	"info": {
+		"_postman_id": "6139982d-0ca8-40ed-8724-03efdc3835d1",
+		"name": "Broadcasting-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "17022881"
+	},
+	"item": [
+		{
+			"name": "Send notification",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/ticketbooking",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"ticketbooking"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
